@@ -34,3 +34,7 @@
 |:--------|:--------:|--------:|
 |**Express js** | <center>Server side</center> | *백 엔드 프레임워크* |
 |**Socker.io** | <center>Server side</center> | *풀 스택 프레임워크* |
+
+* web framwork의 구분
+
+덩치가 커진 웹 애플리케이션, 서비스, 페이지를 개발하는데 수월하게 하기위해 사용하는 뼈대의 구조와 범위가 다른 것일 뿐! 어렵지 않다.
