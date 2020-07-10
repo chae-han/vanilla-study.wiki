@@ -1,5 +1,5 @@
 # framework 란?
-* 1)framework 사전적 의미 : 뼈대, 틀 구조
+* 1) framework 사전적 의미 : 뼈대, 틀 구조
 
 * 2) software에서 framework 의미 :  복잡한 문제를 해결하거나 서술하는 데 사용되는 기본 개념 구조
 
