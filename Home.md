@@ -13,6 +13,12 @@
 
 |  <center>web framework</center> |  <center>사용 언어</center> |  <center>프레임워크 분류</center> |
 |:--------|:--------:|--------:|
-|**Spring** | <center>JAVA</center> |*cell 1x3* |
-|**Laravel** | <center>cell 2x2 </center> |*cell 2x3* |
-|**cell 3x1** | <center>cell 3x2 </center> |*cell 3x3* |
+|**Spring** | <center>JAVA</center> |*풀 스택 프레임워크* |
+|**Laravel** | <center>PHP</center> |*백 엔드 프레임워크* |
+|**Django** | <center>Python</center> |*풀 스택 프레임워크* |
+|**Ruby on Rails** | <center>Ruby</center> |*풀 스택 프레임워크* |
+|**Angular JS, Vue.Js** | <center>JavaScript</center> |*프런트 엔드 프레임워크* |
+
+# Node.js framework 종류
+
+* Node.js 란? 구글 크롬의 자바 크롬의 JavaScript 엔진(V8 Engine)으로 빌드 된 JavaScript 런타임. 즉 소프트웨어 플랫폼
