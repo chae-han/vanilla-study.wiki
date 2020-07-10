@@ -12,7 +12,7 @@
 # web framework 종류
 
 |  <center>web framework</center> |  <center>사용 언어</center> |  <center>side</center> |  <center>프레임워크 분류</center> |
-|:--------|:--------:|--------:|
+|:--------|:--------:|--------:|--------:|
 |**Spring** | <center>JAVA</center> | <center>Server side</center> |*풀 스택 프레임워크* |
 |**Laravel** | <center>PHP</center> | <center>Server side</center> |*백 엔드 프레임워크* |
 |**Django** | <center>Python</center> | <center>Server side</center> |*풀 스택 프레임워크* |
