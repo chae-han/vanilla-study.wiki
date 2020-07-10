@@ -20,7 +20,7 @@
 |**Angular JS, Vue.Js** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 |**React** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 
-* 풀 스택 프레임워크는 백 엔드 프레임워크로 쓰일수 있음을 기억 (용어에 매몰되지 말것!)
+* 풀 스택 프레임워크는 백 엔드 프레임워크로 쓰일 수 있음을 기억 (용어에 매몰되지 말것!)
 
 # Node.js framework 종류
 
