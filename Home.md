@@ -11,8 +11,8 @@
 
 # web framework 종류
 
-|  <center>Header1</center> |  <center>Header2</center> |  <center>Header3</center> |
+|  <center>web framework</center> |  <center>사용 언어</center> |  <center>프레임워크 분류</center> |
 |:--------|:--------:|--------:|
-|**cell 1x1** | <center>cell 1x2 </center> |*cell 1x3* |
-|**cell 2x1** | <center>cell 2x2 </center> |*cell 2x3* |
+|**Spring** | <center>JAVA</center> |*cell 1x3* |
+|**Laravel** | <center>cell 2x2 </center> |*cell 2x3* |
 |**cell 3x1** | <center>cell 3x2 </center> |*cell 3x3* |
