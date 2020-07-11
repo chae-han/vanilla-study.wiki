@@ -1,6 +1,6 @@
 # 개괄적인 web 아키텍쳐
 
-![ddd](https://github.com/vanilla-terrykerrigan/framework_study/issues/1#issue-655129692)
+
 
 # framework 란?
 
