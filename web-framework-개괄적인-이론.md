@@ -40,7 +40,11 @@
 |**Angular JS, Vue.Js** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 |**React** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 
-* 풀 스택 프레임워크는 프런트 엔드 및 백 엔드 코딩 모두에 사용될수 있는 것을 의미. 용어에 매몰되지 말것!
+* 풀 스택 프레임워크는 프런트 엔드 및 백 엔드 코딩 모두에 사용될수 있는 것을 의미. 
+
+* 풀 스택 의미를 보여주는 그림
+
+
 
 # Node.js framework 종류
 
