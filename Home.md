@@ -3,7 +3,7 @@
 
 ![web](https://user-images.githubusercontent.com/66206572/87216139-a54c7f80-c377-11ea-96c7-47df29b1660c.jpg)
 
-# framework 란?
+# web framework 란?
 
 * 1) framework 사전적 의미 : 뼈대, 틀 구조
 
