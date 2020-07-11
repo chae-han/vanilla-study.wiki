@@ -41,7 +41,7 @@
 |**Angular JS, Vue.Js** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 |**React** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 
-참고) .Net core : .NET Core 런타임 framework
+참고) .Net core : .NET Core 런타임 framework (아래 Node.js 런타임 framework와 비교해서 생각해 볼 것)
 
 * "풀 스택 프레임워크"는 **프런트 엔드 및 백 엔드 코딩 모두에 사용될수 있**는 것을 의미. 
 
@@ -54,6 +54,14 @@
 * Node.js 란? 
 
 구글 크롬의 자바 크롬의 JavaScript 엔진(V8 Engine)으로 빌드 된 JavaScript 런타임. 즉 소프트웨어 플랫폼
+
+- 자바스크립트 엔진 : 자바스크립트 엔진은 '파싱'과 'JIT 컴파일'을 하는 머신을 제공. (자바스크립트로 쓰여진 스크립트를 기계가 실행가능한 과정을 만들어내는 과정) (ex)Google V8 엔진)
+
+- 자바스크립트  :  프로그램에 실행동안 사용 가능한 내장된 라이브러리를 제공합니다.
+
+* Node.js 와 chrome 은 무엇이 다를까?
+
+크롬(Chrome)과 Node.js는 같은 엔진(Google의 V8 엔진)을 공유하지만, 다른 런타임(runtime) 환경, 즉 크롬(Chrome)과 Node.js라는 다른 실행 환경을 가지고 있는 것
 
 * 종류
 
