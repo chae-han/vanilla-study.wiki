@@ -1,6 +1,6 @@
 # 개괄적인 web 아키텍쳐
 
-![](file:///Users/terrykerrigan/Downloads/%E1%84%80%E1%85%A2%E1%84%80%E1%85%AA%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%86%AB%20%E1%84%8B%E1%85%B0%E1%86%B8%20%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%A8.jpg)
+![webarch](file:///Users/terrykerrigan/Downloads/web_arch.jpg)
 
 # framework 란?
 
