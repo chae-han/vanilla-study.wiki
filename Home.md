@@ -1,6 +1,6 @@
 # 개괄적인 web 아키텍쳐
 
-
+![web](https://user-images.githubusercontent.com/66206572/87216139-a54c7f80-c377-11ea-96c7-47df29b1660c.jpg)
 
 # framework 란?
 
