@@ -21,7 +21,13 @@
 
 * framework study를 위한 결론 : 이 뼈대의 범위와 디자인은 어떠하며, 이것이 어떻게 개발을 수월하게 하는가를 집중적으로 볼것
 
+* 
+
 ![div_framework](https://user-images.githubusercontent.com/66206572/87216192-33286a80-c378-11ea-9f48-fdff0ffcdab6.jpg)
+
+* Monolithic vs Microservices
+
+![](https://user-images.githubusercontent.com/66206572/87216954-412db980-c37f-11ea-83e9-35155d7932b2.png)
 
 # web framework 종류
 
