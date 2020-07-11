@@ -63,6 +63,8 @@
 
 크롬(Chrome)과 Node.js는 같은 엔진(Google의 V8 엔진)을 공유하지만, 다른 런타임(runtime) 환경, 즉 크롬(Chrome)과 Node.js라는 다른 실행 환경을 가지고 있는 것
 
+(tip: 런타임(runtime)과 엔진(Engine)의 관계는 전통적인 컴파일드 언어에서 링커와 컴파일러의 관계)
+
 * 종류
 
 |  <center>Node.js framework</center> |  <center>side</center> |  <center>프레임워크 분류</center> |
