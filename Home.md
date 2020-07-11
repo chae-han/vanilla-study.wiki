@@ -1,4 +1,5 @@
 # 개괄적인 web 아키텍쳐
+![](https://user-images.githubusercontent.com/66206572/87216243-d0839e80-c378-11ea-8c47-da7fd33d554c.png)
 
 ![web](https://user-images.githubusercontent.com/66206572/87216139-a54c7f80-c377-11ea-96c7-47df29b1660c.jpg)
 
