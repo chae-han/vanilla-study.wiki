@@ -12,6 +12,9 @@
 
 * **결론 : 덩치가 커진 웹 애플리케이션, 서비스, 페이지를 개발하는데 수월하게 하기위해 사용하는 뼈대**
 
+# web framework 범위에 따른 구분
+
+![div_framework](https://user-images.githubusercontent.com/66206572/87216192-33286a80-c378-11ea-9f48-fdff0ffcdab6.jpg)
 
 # web framework 종류
 
