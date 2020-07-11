@@ -49,9 +49,9 @@
 
 ![](https://user-images.githubusercontent.com/66206572/87217081-a930cf80-c380-11ea-9993-cc5cf75727ec.png)
 
-# Node.js framework 종류
+# Node.js framework
 
-* Node.js 란? 
+#### Node.js 란? 
 
 구글 크롬의 자바 크롬의 JavaScript 엔진(V8 Engine)으로 빌드 된 JavaScript 런타임. 즉 소프트웨어 플랫폼
 
@@ -59,13 +59,13 @@
 
 2) 자바스크립트  :  프로그램에 실행동안 사용 가능한 '내장된 라이브러리'를 제공
 
-* Node.js 와 chrome 은 무엇이 다를까?
+#### Node.js 와 chrome 은 무엇이 다를까?
 
 크롬(Chrome)과 Node.js는 같은 엔진(Google의 V8 엔진)을 공유하지만, 다른 런타임(runtime) 환경, 즉 크롬(Chrome)과 Node.js라는 다른 실행 환경을 가지고 있는 것
 
 (tip: 런타임(runtime)과 엔진(Engine)의 관계는 전통적인 컴파일드 언어에서 링커와 컴파일러의 관계)
 
-* 종류
+#### 종류
 
 |  <center>Node.js framework</center> |  <center>side</center> |  <center>프레임워크 분류</center> |
 |:--------|:--------:|--------:|
