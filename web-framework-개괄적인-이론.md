@@ -41,7 +41,7 @@
 |**Angular JS, Vue.Js** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 |**React** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 
-' 참고) .Net core : .NET Core 런타임 framework
+참고) .Net core : .NET Core 런타임 framework
 
 * "풀 스택 프레임워크"는 **프런트 엔드 및 백 엔드 코딩 모두에 사용될수 있**는 것을 의미. 
 
