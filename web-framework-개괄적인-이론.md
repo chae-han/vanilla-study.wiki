@@ -37,8 +37,11 @@
 |**Laravel** | <center>PHP</center> | <center>Server side</center> |*백 엔드 프레임워크* |
 |**Django** | <center>Python</center> | <center>Server side</center> |*풀 스택 프레임워크* |
 |**Ruby on Rails** | <center>Ruby</center> | <center>Server side</center> |*풀 스택 프레임워크* |
+|**.Net core** | <center>c#</center> | <center>Server side</center> |*풀 스택 프레임워크* |
 |**Angular JS, Vue.Js** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
 |**React** | <center>JavaScript</center> | <center>Client side</center> |*프런트 엔드 프레임워크* |
+
+' 참고) .Net core : .NET Core 런타임 framework
 
 * "풀 스택 프레임워크"는 **프런트 엔드 및 백 엔드 코딩 모두에 사용될수 있**는 것을 의미. 
 
