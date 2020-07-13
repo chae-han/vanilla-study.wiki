@@ -85,4 +85,4 @@
 
 이 세 프레임워크를 개괄적으로 비교해 보면 아래와 같다.
 
-![](https://user-images.githubusercontent.com/66206572/87261176-321a4900-c4f0-11ea-8071-4dddf852b648.png)
+![](https://user-images.githubusercontent.com/66206572/87262716-eff40600-c4f5-11ea-9830-ef932b00c30c.png)
