@@ -77,4 +77,4 @@
 
 다양한 Web Framework 들 중 프런트 엔드 프레임 워크인 angular js, 파이썬 기반의 풀 스택 프레임 워크인 django, 그리고 Client side web 개발을 JavaScript가 아니라 서버 쪽 언어로 개발 가능하게 Blazor가 포함된 asp.net core, 이 세 프레임워크를 개괄적으로 비교해 보면 아래와 같다.
 
-![](https://user-images.githubusercontent.com/66206572/87261067-b3251080-c4ef-11ea-9f81-cf47c1295545.jpg)
+![](https://user-images.githubusercontent.com/66206572/87261176-321a4900-c4f0-11ea-8071-4dddf852b648.png)
