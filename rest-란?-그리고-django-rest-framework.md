@@ -41,6 +41,6 @@
 
         soap과 달리 uddi 같은 중간 매체없이 고유 url로 직접 바로 전송하기 때문에 단순하고 빠름
 
-        ![](https://user-images.githubusercontent.com/66206572/87867557-1370f200-c9c9-11ea-8008-0add609df61b.png)
+![](https://user-images.githubusercontent.com/66206572/87867557-1370f200-c9c9-11ea-8008-0add609df61b.png)
 
 ### * rest
