@@ -1,6 +1,6 @@
 ### * SOA 와 ROA
 
-    ##### 1) SOA : service oriented architecture, 서비스 지향 아키텍쳐
+    1) SOA : service oriented architecture, 서비스 지향 아키텍쳐
 
         업무상 일처리에 해당하는 소프트웨어 기능 == 서비스로 판단
 
