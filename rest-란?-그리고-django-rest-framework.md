@@ -29,7 +29,7 @@
 
         d) 서비스 요청자와 서비스 제공자 간에 soap을 이용하여 서비스를 호출하고 결과를 돌려받음  
 
-        ![](https://user-images.githubusercontent.com/66206572/87867556-0a802080-c9c9-11ea-8afb-f6a3cf5c2906.png)
+![](https://user-images.githubusercontent.com/66206572/87867556-0a802080-c9c9-11ea-8afb-f6a3cf5c2906.png)
 
     2) rest : representational state transfer
 
