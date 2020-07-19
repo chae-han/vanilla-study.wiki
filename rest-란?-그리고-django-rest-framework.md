@@ -41,6 +41,8 @@
 
         soap과 달리 uddi 같은 중간 매체없이 고유 url로 직접 바로 전송하기 때문에 단순하고 빠름
 
+        HTTP URL을 통해 자원을 명시하고, HTTP Method(POST, GET, DELETE, PUT)를 통해 해당 자원에 대한 CRUD(CREATE, READ, UPDATE, DELETE) 오퍼레이션을 적용하는 것
+
 ![](https://user-images.githubusercontent.com/66206572/87867557-1370f200-c9c9-11ea-8008-0add609df61b.png)
 
 ### * rest
