@@ -14,7 +14,23 @@
      - paint : 여러 layer들에 모든 시각적 부분을 그리는 작업으로, 그리기 호출 목록을 생성하고 픽셀을 채우는 프로세스
      - compositing(합성) : 페이지를 구성하는 여러 부분들이 여러 layer들로 그려졌기에, 페이지가 정확히 렌더링 되려면 정확한 순서를 지켜 화면에 그려져야 한다.  
 
-# 2. css 기본 문법과 박스 모델
+# 2. content를 화면에 그리는 여러가지 방법
+
+(참고: https://velog.io/@jakeseo_me/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90-%EA%B7%B8%EB%A6%BC%EC%9D%84-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-SVG-vs-Canvas)
+
+     - 그림판, 포토샵에서 그려서 첨부
+
+     - DOM 요소 사용 : 우리가 아는 일반적인 방법으로 html, css, javascript 사용하는 것, 브라우저에 화면에 표시 할 내용을 알려주는 그리기 지시에 불과하며, 결국 지시된 코드를 시각적으로 변환하는 것은 browser의 graphic API 에 의해 처리됨 (즉, 메모리 내에서 최종 출력 모양을 위한 모델을 만든 후, 브라우저가 이해하는 그리기 호출로 변경)
+
+![](https://user-images.githubusercontent.com/66206572/89121184-b4969700-d4f7-11ea-9a69-74c452c39f9c.png)
+
+     - canvas 요소 사용 : 즉각적인 모드, 자바스크립트 드로잉 API (자바스크립트에 익숙한 사람, 또는 콘솔 게임같이 사용자와 상호작용할때 사용)
+
+![](https://user-images.githubusercontent.com/66206572/89121190-c710d080-d4f7-11ea-94e5-74d388f7a481.png)
+
+     - SVG 요소 사용 : 해상도가 깨지지 않는 벡터 아트 구현
+
+# 3. css 기본 문법과 박스 모델
 
 **selector {property:value; property:value;}**
 
@@ -22,7 +38,7 @@ html 요소 (div, p, ...)들은 모두 box 이다. css는 이 box 들의 style�
 
 (welcome to box world! 😂)
 
-### 2-1. selector
+### 3-1. selector
 
 selector 로 지정할수 있는 것은 아래와 같다. 
  
@@ -45,7 +61,7 @@ selector들은 모두 box이다. (어마무시한 박스들의 향연)
      - 테두리(border) : 내용와 패딩 주변을 감싸는 테두리
      - 마진(margin) : 테두리와 이웃하는 html 요소 사이의 간격, 마진은 눈에 보이지 않음
 
-### 2-3. box 가 가질수 있는 속성
+### 3-3. box 가 가질수 있는 속성
 
 box 에 대해 생각해보자.
 
@@ -66,22 +82,6 @@ box 에 대해 생각해보자.
 * **box는 크기는 그대로 존재하면서 안보여지게 하거나(레이아웃에 영향), 아예 숨길수도 있다.**
 
 ... 계속 수정 중
-
-# 3. content를 화면에 그리는 여러가지 방법
-
-(참고: https://velog.io/@jakeseo_me/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90-%EA%B7%B8%EB%A6%BC%EC%9D%84-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-SVG-vs-Canvas)
-
-     - 그림판, 포토샵에서 그려서 첨부
-
-     - DOM 요소 사용 : 우리가 아는 일반적인 방법으로 html, css, javascript 사용하는 것, 브라우저에 화면에 표시 할 내용을 알려주는 그리기 지시에 불과하며, 결국 지시된 코드를 시각적으로 변환하는 것은 browser의 graphic API 에 의해 처리됨 (즉, 메모리 내에서 최종 출력 모양을 위한 모델을 만든 후, 브라우저가 이해하는 그리기 호출로 변경)
-
-![](https://user-images.githubusercontent.com/66206572/89121184-b4969700-d4f7-11ea-9a69-74c452c39f9c.png)
-
-     - canvas 요소 사용 : 즉각적인 모드, 자바스크립트 드로잉 API (자바스크립트에 익숙한 사람, 또는 콘솔 게임같이 사용자와 상호작용할때 사용)
-
-![](https://user-images.githubusercontent.com/66206572/89121190-c710d080-d4f7-11ea-94e5-74d388f7a481.png)
-
-     - SVG 요소 사용 : 해상도가 깨지지 않는 벡터 아트 구현
 
 
 참고 : http://tcpschool.com/css/css3_transform_2Dtransform
