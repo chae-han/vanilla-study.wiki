@@ -1,0 +1,21 @@
+# 1. css 기본 문법
+과 박스 모델
+
+selector {property:value; property:value;}
+
+html 요소 (div, p, ...)들은 모두 box 이다.
+
+css는 이 box 들의 style을 지정하기 위한 문법이다.
+
+### 1-1. selector
+
+selector 가 될수 있는 것은 아래와 같다.
+ 
+
+- html 요소
+- id
+- class
+- group (우의 selector들을 여러개 같이 사용하는 것, ','로 구분하여 연결)
+
+
+
