@@ -22,7 +22,7 @@ html 요소 (div, p, ...)들은 모두 box 이다. css는 이 box 들의 style�
 
 (welcome to box world! 😂)
 
-### 1-1. selector
+### 2-1. selector
 
 selector 로 지정할수 있는 것은 아래와 같다. 
  
@@ -32,7 +32,7 @@ selector 로 지정할수 있는 것은 아래와 같다.
      - class
      - group (우의 selector들을 여러개 같이 사용하는 것, ','로 구분하여 연결)
 
-### 1-2. box model
+### 2-2. box model
 
 selector들은 모두 box이다. (어마무시한 박스들의 향연)
 
@@ -45,7 +45,7 @@ selector들은 모두 box이다. (어마무시한 박스들의 향연)
      - 테두리(border) : 내용와 패딩 주변을 감싸는 테두리
      - 마진(margin) : 테두리와 이웃하는 html 요소 사이의 간격, 마진은 눈에 보이지 않음
 
-### 1-3. box 가 가질수 있는 속성
+### 2-3. box 가 가질수 있는 속성
 
 box 에 대해 생각해보자.
 
@@ -65,6 +65,15 @@ box 에 대해 생각해보자.
 
 * **box는 크기는 그대로 존재하면서 안보여지게 하거나(레이아웃에 영향), 아예 숨길수도 있다.**
 
+3. content를 화면에 표시하는 여러가지 방법
+
+     - DOM 요소 사용 : 우리가 아는 일반적인 방법으로 html, css, javascript 사용하는 것, 브라우저에 화면에 표시 할 내용을 알려주는 그리기 지시에 불과하며, 결국 지시된 코드를 시각적으로 변환하는 것은 browser의 graphic API 에 의해 처리됨 (즉, 메모리 내에서 최종 출력 모양을 위한 모델을 만든 후, 브라우저가 이해하는 그리기 호출로 변경)
+
+     ![](https://user-images.githubusercontent.com/66206572/89121184-b4969700-d4f7-11ea-9a69-74c452c39f9c.png)
+
+     - canvas 요소 사용 : 즉각적인 모드,  
+
+     ![](https://user-images.githubusercontent.com/66206572/89121190-c710d080-d4f7-11ea-94e5-74d388f7a481.png)
 
 
 참고 : http://tcpschool.com/css/css3_transform_2Dtransform
