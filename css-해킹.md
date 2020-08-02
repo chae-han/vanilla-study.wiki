@@ -67,6 +67,8 @@ box 에 대해 생각해보자.
 
 # 3. content를 화면에 그리는 여러가지 방법
 
+(참고: https://velog.io/@jakeseo_me/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90-%EA%B7%B8%EB%A6%BC%EC%9D%84-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-SVG-vs-Canvas)
+
      - 그림판, 포토샵에서 그려서 첨부
 
      - DOM 요소 사용 : 우리가 아는 일반적인 방법으로 html, css, javascript 사용하는 것, 브라우저에 화면에 표시 할 내용을 알려주는 그리기 지시에 불과하며, 결국 지시된 코드를 시각적으로 변환하는 것은 browser의 graphic API 에 의해 처리됨 (즉, 메모리 내에서 최종 출력 모양을 위한 모델을 만든 후, 브라우저가 이해하는 그리기 호출로 변경)
