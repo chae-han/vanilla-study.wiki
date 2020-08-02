@@ -35,7 +35,7 @@ box 에 대해 생각해보자.
 
 * 다른 box를 넣어서 배치할수 있는 큰 box와 다른 box를 넣을수 없을정도로 작은 box가 존재한다.
 
-     - 큰 box : display 속성이 block 인 요소를 의미한다. 언제나 새로운 line 에서 시작하여, 그 line의 모든 너비를 차지한다. (ex) /<div/>, <h1>, <p>, <ul>, <ol>, <form>)
+     - 큰 box : display 속성이 block 인 요소를 의미한다. 언제나 새로운 line 에서 시작하여, 그 line의 모든 너비를 차지한다. (ex) '<div'>, <h1>, <p>, <ul>, <ol>, <form>)
      - 작은 box : display 속성이 inline 인 요소를 의미한다. 새로운 line에서 시작하지 않으며, 너비도 내용물 content 만큼만 차지한다. (ex) <span>, <a>, <img>)
 
      
