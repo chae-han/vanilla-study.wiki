@@ -20,5 +20,5 @@ selector 로 지정할수 있는 것은 아래와 같다.
 
 selector들은 모두 box이다. 
 
-
+![gecko reflow visualiztion](https://user-images.githubusercontent.com/66206572/89114504-28b14a80-d4b8-11ea-9227-93a9096322a7.png)
 
