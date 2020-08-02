@@ -65,6 +65,8 @@ box 에 대해 생각해보자.
 
 * **box는 크기는 그대로 존재하면서 안보여지게 하거나(레이아웃에 영향), 아예 숨길수도 있다.**
 
+... 계속 수정 중
+
 # 3. content를 화면에 그리는 여러가지 방법
 
 (참고: https://velog.io/@jakeseo_me/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90-%EA%B7%B8%EB%A6%BC%EC%9D%84-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0-SVG-vs-Canvas)
