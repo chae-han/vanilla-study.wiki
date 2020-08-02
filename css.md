@@ -3,9 +3,9 @@
 
 selector {property:value; property:value;}
 
-html 요소 (div, p, ...)들은 모두 box 이다.
+html 요소 (div, p, ...)들은 모두 box 이다. css는 이 box 들의 style을 지정하기 위한 문법이다.
 
-css는 이 box 들의 style을 지정하기 위한 문법이다.
+(welcome to box world! 😂)
 
 ### 1-1. selector
 
