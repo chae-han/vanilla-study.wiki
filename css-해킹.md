@@ -43,21 +43,21 @@ selector들은 모두 box이다. (어마무시한 박스들의 향연)
 
 box 에 대해 생각해보자.
 
-* **다른 box를 넣어서 배치할수 있는 큰 box와 다른 box를 넣을수 없을정도로 작은 box가 존재한다.**
+  * **다른 box를 넣어서 배치할수 있는 큰 box와 다른 box를 넣을수 없을정도로 작은 box가 존재한다.**
 
      - 큰 box : display 속성이 block 인 요소를 의미한다. 언제나 새로운 line 에서 시작하여, 그 line의 모든 너비를 차지한다. (ex) div, h1, p, ul, ol, form)
      - 작은 box : display 속성이 inline 인 요소를 의미한다. 새로운 line에서 시작하지 않으며, 너비도 내용물 content 만큼만 차지한다. (ex) span, a, img)
      - 위와 같이 html 모든 요소들은 각자 자신의 기본 display property 값을 가지고 있고, 이 property는 변경 가능
        (block, inline, inline-block)
      
-* **box모델은 포장한 선물박스와 같다. html 요소를 감싸는 포장박스 같은 '사각형의 border' 와,  그 포장 안에는 실제 내용물인 '사각형의 content'가 있다.** 
+  * **box모델은 포장한 선물박스와 같다. html 요소를 감싸는 포장박스 같은 '사각형의 border' 와,  그 포장 안에는 실제 내용물인 '사각형의 content'가 있다.** 
 
      - content(html 요소) 는 사각형으로 높이과 너비 값을 가진다. 그리고 그 값은 단위가 있다. 
      - border 는 포장박스의 두께, 스타일 등을 정의할수 있다. 
      - border와 content간의 관계를 정의해야 한다. (padding)
      - 여러 box들간의 관계도 정의해야한다. (margin)
 
-* **box는 크기는 그대로 존재하면서 안보여지게 하거나(레이아웃에 영향), 아예 숨길수도 있다.**
+  * **box는 크기는 그대로 존재하면서 안보여지게 하거나(레이아웃에 영향), 아예 숨길수도 있다.**
 
 
 
