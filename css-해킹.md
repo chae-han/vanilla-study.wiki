@@ -65,15 +65,19 @@ box 에 대해 생각해보자.
 
 * **box는 크기는 그대로 존재하면서 안보여지게 하거나(레이아웃에 영향), 아예 숨길수도 있다.**
 
-# 3. content를 화면에 표시하는 여러가지 방법
+# 3. content를 화면에 그리는 여러가지 방법
+
+     - 그림판, 포토샵에서 그려서 첨부
 
      - DOM 요소 사용 : 우리가 아는 일반적인 방법으로 html, css, javascript 사용하는 것, 브라우저에 화면에 표시 할 내용을 알려주는 그리기 지시에 불과하며, 결국 지시된 코드를 시각적으로 변환하는 것은 browser의 graphic API 에 의해 처리됨 (즉, 메모리 내에서 최종 출력 모양을 위한 모델을 만든 후, 브라우저가 이해하는 그리기 호출로 변경)
 
 ![](https://user-images.githubusercontent.com/66206572/89121184-b4969700-d4f7-11ea-9a69-74c452c39f9c.png)
 
-     - canvas 요소 사용 : 즉각적인 모드,  
+     - canvas 요소 사용 : 즉각적인 모드, 자바스크립트 드로잉 API (자바스크립트에 익숙한 사람, 또는 콘솔 게임같이 사용자와 상호작용할때 사용)
 
 ![](https://user-images.githubusercontent.com/66206572/89121190-c710d080-d4f7-11ea-94e5-74d388f7a481.png)
+
+     - SVG 요소 사용 : 해상도가 깨지지 않는 벡터 아트 구현
 
 
 참고 : http://tcpschool.com/css/css3_transform_2Dtransform
