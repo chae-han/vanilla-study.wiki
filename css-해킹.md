@@ -1,5 +1,7 @@
 # 1. From the DOM tree to the final rendering
 
+![pixel pipe line](https://user-images.githubusercontent.com/66206572/89120770-ce35df80-d4f3-11ea-8de6-e454b3dc0f34.png)
+
      - javascript : 데이터 정렬, jQuery의 animate 함수, DOM 요소 추가등 시각적 변화를 일으키는 작업을 함
                     (단, 반드시 javascript로 시각적 변화를 트리거할 필요는 없음, 다른 api들이 많이 존재)
      - style : 어떤 css 규칙을 html의 어떤 요소에 적용할지 계산
