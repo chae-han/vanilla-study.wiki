@@ -1,5 +1,4 @@
-# 1. css 기본 문법
-과 박스 모델
+# 1. css 기본 문법과 박스 모델
 
 selector {property:value; property:value;}
 
