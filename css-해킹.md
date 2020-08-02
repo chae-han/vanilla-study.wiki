@@ -1,4 +1,6 @@
-# 1. 
+# 1. From the DOM tree to the final rendering
+
+
 
 # 2. css 기본 문법과 박스 모델
 
