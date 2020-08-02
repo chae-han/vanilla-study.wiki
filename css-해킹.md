@@ -69,11 +69,11 @@ box 에 대해 생각해보자.
 
      - DOM 요소 사용 : 우리가 아는 일반적인 방법으로 html, css, javascript 사용하는 것, 브라우저에 화면에 표시 할 내용을 알려주는 그리기 지시에 불과하며, 결국 지시된 코드를 시각적으로 변환하는 것은 browser의 graphic API 에 의해 처리됨 (즉, 메모리 내에서 최종 출력 모양을 위한 모델을 만든 후, 브라우저가 이해하는 그리기 호출로 변경)
 
-     ![](https://user-images.githubusercontent.com/66206572/89121184-b4969700-d4f7-11ea-9a69-74c452c39f9c.png)
+![](https://user-images.githubusercontent.com/66206572/89121184-b4969700-d4f7-11ea-9a69-74c452c39f9c.png)
 
      - canvas 요소 사용 : 즉각적인 모드,  
 
-     ![](https://user-images.githubusercontent.com/66206572/89121190-c710d080-d4f7-11ea-94e5-74d388f7a481.png)
+![](https://user-images.githubusercontent.com/66206572/89121190-c710d080-d4f7-11ea-94e5-74d388f7a481.png)
 
 
 참고 : http://tcpschool.com/css/css3_transform_2Dtransform
