@@ -1,6 +1,12 @@
 # 1. From the DOM tree to the final rendering
 
-
+     - javascript : 데이터 정렬, jQuery의 animate 함수, DOM 요소 추가등 시각적 변화를 일으키는 작업을 함
+                    (단, 반드시 javascript로 시각적 변화를 트리거할 필요는 없음, 다른 api들이 많이 존재)
+     - style : 어떤 css 규칙을 html의 어떤 요소에 적용할지 계산
+     - layout calculation : 실제 style을 계산하는 단계로, 화면에서 얼마의 공간을 차지하고 어디에 배치되는지 계산
+                            (이 프로세스는 브라우저에 상당한 영향을 줄 수 있음)
+     - paint : 여러 layer들에 모든 시각적 부분을 그리는 작업으로, 그리기 호출 목록을 생성하고 픽셀을 채우는 프로세스
+     - compositing(합성) : 페이지를 구성하는 여러 부분들이 여러 layer들로 그려졌기에, 페이지가 정확히 렌더링 되려면 정확한 순서를 지켜 화면에 그려져야 한다.  
 
 # 2. css 기본 문법과 박스 모델
 
