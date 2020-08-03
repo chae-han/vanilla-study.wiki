@@ -34,7 +34,7 @@
 
 screen, window(viewport), document(page)  
 
-이미지
+![viewport 데스크톱, 모바일 차이](https://user-images.githubusercontent.com/66206572/89156237-47d9d600-d5a5-11ea-92f0-78ce85a374ac.png)
 
 ### 3-1. viewport 란?
 
