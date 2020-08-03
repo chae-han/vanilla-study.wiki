@@ -38,7 +38,13 @@
 
      1. 데크스톱의 브라우저 : 페이지 크기는 그대로이고, 브라우저 창 조절에 따라 페이지에서 보여지는 부분이 변동
 
-        (-> 브라우저 창(visible area)의 viewport와 동일)
+        (-> window.innerWidth는 창 틀을 제외한 content와 스크롤을 포함한 크기로, viewport(document.documentElement.clientWidth) 와 window.innerWidth는 동일)
+
+![데스크톱 브라우저에서 screen, window outer/inner, viewport](https://user-images.githubusercontent.com/66206572/89160714-76a77a80-d5ac-11ea-9a92-8573c3268f32.png)
+
+![데스크톱 브라우저 창 사이즈 조절에 따른 사이즈 변경](https://user-images.githubusercontent.com/66206572/89160812-a0f93800-d5ac-11ea-8fac-2dfadd058b54.png)
+
+위 그림과 같이 데스크톱 브라우저에서 window inner와 viewport가 동일함
 
      2. 스마트폰의 브라우저 : 브라우저 창 사이즈는 그대로이고, 확대/축소에 따라 페이지에서 보여지는 부분의 '배율이 변경'됨.(크기 변경 x)
 
