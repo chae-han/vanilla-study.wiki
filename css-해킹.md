@@ -34,6 +34,12 @@
 
 ### 3-1. viewport 란?
 
+해상도란? 얼마나 많은 픽셀로 이루어져 있는가를 의미. ex) 1920 x 1080이라고 하면 가로 1920개의 픽셀 , 세로 1080개의 픽셀이 있음을 의미
+
+아래의 모든 width와 height들은 meter 같은 길이 개념이 아니다. 얼마나 많은 CSS pixels 로 이뤄져 있는가를 의미한다.
+
+(the inner width of the window is measured in CSS pixels)
+
 ![viewport 데스크톱, 모바일 차이](https://user-images.githubusercontent.com/66206572/89156237-47d9d600-d5a5-11ea-92f0-78ce85a374ac.png)
 
      1. 데크스톱의 브라우저 : 페이지 크기는 그대로이고, 브라우저 창 조절에 따라 페이지에서 보여지는 부분이 변동
@@ -46,7 +52,6 @@
 
 위 그림과 같이 데스크톱 브라우저에서 window inner와 viewport가 동일하다. 
 
-**반드시 기억해야할 부분! the inner width of the window is measured in CSS pixels**
 
      2. 스마트폰의 브라우저 : 브라우저 창 사이즈는 그대로이고, 확대/축소에 따라 페이지에서 보여지는 부분의 '배율이 변경'됨.(크기 변경 x)
 
