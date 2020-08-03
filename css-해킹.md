@@ -46,7 +46,7 @@
 
 위 그림과 같이 데스크톱 브라우저에서 window inner와 viewport가 동일하다. 
 
-**"반드시 기억해야할 부분! the inner width of the window is measured in CSS pixels" **
+**반드시 기억해야할 부분! the inner width of the window is measured in CSS pixels**
 
      2. 스마트폰의 브라우저 : 브라우저 창 사이즈는 그대로이고, 확대/축소에 따라 페이지에서 보여지는 부분의 '배율이 변경'됨.(크기 변경 x)
 
