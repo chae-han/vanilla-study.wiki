@@ -30,7 +30,25 @@
 
      - SVG 요소 사용 : 해상도가 깨지지 않는 벡터 아트 구현
 
-# 3. css 기본 문법과 박스 모델
+# 3. 화면에 대해서
+
+screen, window(viewport), document(page)  
+
+이미지
+
+### 3-1. viewport 란?
+
+     1. 데크스톱의 브라우저 : 페이지 크기는 그대로이고, 브라우저 창 조절에 따라 페이지에서 보여지는 부분이 변동
+
+        (-> 브라우저 창(visible area)의 viewport와 동일)
+
+     2. 스마트폰의 브라우저 : 브라우저 창 사이즈는 그대로이고, 확대/축소에 따라 페이지에서 보여지는 부분의 '배율이 변경'됨.(크기 변경 x)
+
+        (-> 모바일의 viewport는 브라우저 창(visible area) 보다 크거나 작을수 있음)
+
+meta viewport 태그 : page(document)의 크기 및 배율을 제어하는 방법을 지시
+
+# 4. css 기본 문법과 박스 모델
 
 **selector {property:value; property:value;}**
 
@@ -38,7 +56,7 @@ html 요소 (div, p, ...)들은 모두 box 이다. css는 이 box 들의 style�
 
 (welcome to box world! 😂)
 
-### 3-1. selector
+### 4-1. selector
 
 selector 로 지정할수 있는 것은 아래와 같다. 
  
@@ -48,7 +66,7 @@ selector 로 지정할수 있는 것은 아래와 같다.
      - class
      - group (우의 selector들을 여러개 같이 사용하는 것, ','로 구분하여 연결)
 
-### 2-2. box model
+### 4-2. box model
 
 selector들은 모두 box이다. (어마무시한 박스들의 향연)
 
@@ -61,7 +79,7 @@ selector들은 모두 box이다. (어마무시한 박스들의 향연)
      - 테두리(border) : 내용와 패딩 주변을 감싸는 테두리
      - 마진(margin) : 테두리와 이웃하는 html 요소 사이의 간격, 마진은 눈에 보이지 않음
 
-### 3-3. box 가 가질수 있는 속성
+### 4-3. box 가 가질수 있는 속성
 
 box 에 대해 생각해보자.
 
