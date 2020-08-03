@@ -32,11 +32,9 @@
 
 # 3. 화면에 대해서
 
-screen, window(viewport), document(page)  
+### 3-1. viewport 란?
 
 ![viewport 데스크톱, 모바일 차이](https://user-images.githubusercontent.com/66206572/89156237-47d9d600-d5a5-11ea-92f0-78ce85a374ac.png)
-
-### 3-1. viewport 란?
 
      1. 데크스톱의 브라우저 : 페이지 크기는 그대로이고, 브라우저 창 조절에 따라 페이지에서 보여지는 부분이 변동
 
@@ -47,6 +45,8 @@ screen, window(viewport), document(page)
         (-> 모바일의 viewport는 브라우저 창(visible area) 보다 크거나 작을수 있음)
 
 meta viewport 태그 : page(document)의 크기 및 배율을 제어하는 방법을 지시
+
+screen, window(viewport), document(page)  
 
 # 4. css 기본 문법과 박스 모델
 
