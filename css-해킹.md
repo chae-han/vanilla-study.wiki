@@ -58,6 +58,8 @@
 
 ### 3-2. 단위 (Physical pixels, CSS pixels, dip, dpr, ppi, dpi)
 
+![](https://user-images.githubusercontent.com/66206572/89248400-a311d400-d64a-11ea-83ee-3892b42708a8.png)
+
      1. Physical pixels (dp, device pixels)
 
      2. CSS pixels (dip, Device Independent Pixels)
