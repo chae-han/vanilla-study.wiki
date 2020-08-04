@@ -56,6 +56,22 @@
 
         (-> 모바일의 viewport는 브라우저 창(visible area) 보다 크거나 작을수 있음)
 
+### 3-2. 단위 (Physical pixels, CSS pixels, dip, dpr, ppi, dpi)
+
+     1. Physical pixels (dp, device pixels)
+
+     2. CSS pixels (dip, Device Independent Pixels)
+
+     (참고)일반 화면에서 하나의 CSS 픽셀은 하나의 물리적 픽셀에 해당하고 Retina 화면에서 하나의 CSS 픽셀은 4 개의 물리적 픽셀에 해당.
+
+     3. dpr (device pixel ratio)
+        Device Pixel Ratio (dpr) = Physical Pixel (dp) / Device Independent Pixel (dip)
+
+     4. ppi (pixel per inch)
+        화면 픽셀 밀도 (ppi)는 디바이스 표면에 존재하는 픽셀 수를 의미하며, 일반적으로 인치당 픽셀 수를 계산.
+
+     5. dpi (Dots Per Inch)
+
 meta viewport 태그 : page(document)의 크기 및 배율을 제어하는 방법을 지시
 
 screen, window(viewport), document(page)  
