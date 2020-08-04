@@ -63,8 +63,9 @@
      1. Physical pixels (dp, device pixels)
 
      2. CSS pixels (dip, Device Independent Pixels)
-
-     (참고)일반 화면에서 하나의 CSS 픽셀은 하나의 물리적 픽셀에 해당하고 Retina 화면에서 하나의 CSS 픽셀은 4 개의 물리적 픽셀에 해당.
+        CSS 픽셀은 웹 페이지의 컨텐츠를 정확하게 측정하기 위해 브라우저에서 주로 사용되는 추상화 단위 
+        일반적으로 CSS 픽셀을 장치 독립적 픽셀 (DIP)이라하며, 이름에서 알 수 있듯이 CSS 픽셀은 CSS를 작성할 때 사용하는 픽셀
+        (참고)일반 화면에서 하나의 CSS 픽셀은 하나의 물리적 픽셀에 해당하고 Retina 화면에서 하나의 CSS 픽셀은 4 개의 물리적 픽셀에 해당.
 
      3. dpr (device pixel ratio)
         Device Pixel Ratio (dpr) = Physical Pixel (dp) / Device Independent Pixel (dip)
